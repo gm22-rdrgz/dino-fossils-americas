@@ -10,6 +10,8 @@ collection year, and location.
 
 It also demonstrates basic data cleaning and transformation using pandas.
 
+[dino_map.html](https://gm22-rdrgz.github.io/dino-fossils-americas/dino_map.html)
+
 ## Features
 - Interactive map of fossil locations
 - Bar chart for dinosaur diet distribution
